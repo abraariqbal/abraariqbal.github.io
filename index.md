@@ -59,3 +59,21 @@ These improvements demonstrate my ability to apply software engineering principl
 - [Enhanced Source Code](https://github.com/abraariqbal/CS499Capstone/tree/main/SoftwareEngineeingAndDesign)
 
 - [Enhancement Narrative (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/SoftwareEngineeingAndDesignNarrative.pdf)
+
+### Enhancement Two: Algorithms and Data Structures
+
+**Artifact:** Android Inventory Management App
+
+**Original Course:** CS-360 Mobile Architecture and Programming
+
+For my second CS-499 Capstone enhancement, I continued improving my Android Inventory Management App. The goal of this enhancement was to improve the app's efficiency, usability, and inventory management capabilities through the application of algorithms and data structures.
+
+I implemented a linear search algorithm that allows users to search for inventory items by name, sorting functionality that organizes items by name or quantity, and a restocking prioritization feature that prioritizes items based on their stock levels.
+
+These improvements demonstrate my ability to apply algorithmic principles, improve the organization and retrieval of data, develop practical solutions to inventory management problems, and validate functionality through automated testing.
+
+**Enhancement Two Resources:**
+
+- [Enhanced Source Code](https://github.com/abraariqbal/CS499Capstone/tree/main/AlgorithmsAndDataStructures)
+
+- [Enhancement Narrative (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/AlgorithmsAndDataStructuresNarrative.pdf)
