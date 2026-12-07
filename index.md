@@ -42,6 +42,16 @@ In this review, I look at the app's existing functionality, find areas for impro
 
 ## Projects
 
+### Original Artifact: Android Inventory Management App
+
+The original artifact is an Android Inventory Management App developed using Java, Android Studio, and SQLite. The application allows warehouse employees to create accounts, log in, add inventory items, update item quantities, delete items, and receive low-stock SMS notifications.
+
+I selected this artifact for my Capstone because it provided a functional foundation for demonstrating my growth in software engineering and design, algorithms and data structures, and databases.
+
+**Original Artifact Resources:**
+
+- [Original Source Code](https://github.com/abraariqbal/CS499Capstone/tree/main/OriginalArtifact)
+
 ### Enhancement One: Software Engineering and Design
 
 **Artifact:** Android Inventory Management App
