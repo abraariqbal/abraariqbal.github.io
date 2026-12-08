@@ -87,3 +87,21 @@ These improvements demonstrate my ability to apply algorithmic principles, impro
 - [Enhanced Source Code](https://github.com/abraariqbal/CS499Capstone/tree/main/AlgorithmsAndDataStructures)
 
 - [Enhancement Narrative (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/AlgorithmsAndDataStructuresNarrative.pdf)
+
+- ### Enhancement Three: Databases
+
+**Artifact:** Android Inventory Management App
+
+**Original Course:** CS-360 Mobile Architecture and Programming
+
+For my third CS-499 Capstone enhancement, I continued improving my Android Inventory Management App. The goal of this enhancement was to improve the application's database functionality, data integrity, security, and reliability.
+
+I implemented an inventory transaction history system, atomic database transactions, database constraints, and composite indexing. I also strengthened database security through PBKDF2 password hashing, parameterized queries, warehouse-level access validation, and non-destructive database migration.
+
+These improvements demonstrate my ability to implement advanced database concepts, maintain data integrity, identify and mitigate security vulnerabilities, optimize data retrieval, and evaluate database reliability through automated testing. All 12 automated tests passed successfully.
+
+**Enhancement Three Resources:**
+
+- [Enhanced Source Code](https://github.com/abraariqbal/CS499Capstone/tree/main/Databases)
+
+- [Enhancement Narrative (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/DatabasesNarrative.pdf)
