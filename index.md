@@ -88,7 +88,7 @@ These improvements demonstrate my ability to apply algorithmic principles, impro
 
 - [Enhancement Narrative (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/AlgorithmsAndDataStructuresNarrative.pdf)
 
-- ### Enhancement Three: Databases
+### Enhancement Three: Databases
 
 **Artifact:** Android Inventory Management App
 
