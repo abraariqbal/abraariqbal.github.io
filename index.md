@@ -24,6 +24,10 @@ Throughout this capstone course, I will be enhancing an existing software applic
 
 This portfolio will include my projects, code review, enhancement narratives, and professional self-assessment.
 
+## Professional Self-Assessment
+
+[Professional Self-Assessment (PDF)](https://github.com/abraariqbal/CS499Capstone/blob/main/ProfessionalSelfAssessment.pdf)
+
 ## Code Review
 
 As part of my CS-499 Capstone, I did a code review of my Android Inventory Management application, which was originally developed in CS-360 Mobile Architecture and Programming.
